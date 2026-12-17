@@ -64,9 +64,7 @@ different budget. Its results belong to the course configuration in
 [`results/manifest.json`](results/manifest.json).
 
 ### Previous work and research inspiration
-
-ARI grew out of Kasuru Kodanda Rama Raju's M.S. thesis at Stevens Institute of
-Technology. The thesis compared individual fine-tuned small language models
+The previous work to this compared individual fine-tuned small language models
 and voting ensembles on scientific explanations. It examined factual coverage,
 output format compliance, and inference latency. ARI carries that question
 into competition mathematics by comparing independent voting with a supervisor
