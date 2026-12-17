@@ -1,0 +1,282 @@
+nohup: ignoring input
+1/384 complete (single)
+2/384 complete (single)
+3/384 complete (single)
+4/384 complete (single)
+5/384 complete (single)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+20/384 complete (single)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+40/384 complete (single)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+60/384 complete (single)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+80/384 complete (single)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+100/384 complete (single)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+120/384 complete (single)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+140/384 complete (vote)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+160/384 complete (vote)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+180/384 complete (vote)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+200/384 complete (vote)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+220/384 complete (vote)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+240/384 complete (vote)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+260/384 complete (targeted)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+280/384 complete (targeted)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+300/384 complete (targeted)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+320/384 complete (targeted)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+340/384 complete (targeted)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+360/384 complete (targeted)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+380/384 complete (targeted)
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 1: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 2: {"error":"prediction aborted, token repeat limit reached"}
+Ollama /api/chat, attempt 3: {"error":"prediction aborted, token repeat limit reached"}
+{
+  "single": {
+    "items": 128,
+    "correct": 26,
+    "accuracy": 0.203125,
+    "tokens": 205476,
+    "tokens_per_correct": 7902.923076923077,
+    "weighted_output": 1300698,
+    "wall_seconds": 4338.810178496875,
+    "decode_seconds": 4289.747254999,
+    "tool_calls": 94,
+    "empty_answers": 22,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "repeat_aborts": 7,
+    "transport_retries": 0,
+    "token_count_complete_items": 121
+  },
+  "targeted": {
+    "items": 128,
+    "correct": 33,
+    "accuracy": 0.2578125,
+    "tokens": 539155,
+    "tokens_per_correct": 16338.030303030304,
+    "weighted_output": 559597,
+    "wall_seconds": 2488.792494597845,
+    "decode_seconds": 2281.871291981,
+    "tool_calls": 403,
+    "empty_answers": 18,
+    "wrong_to_right": 20,
+    "right_to_wrong": 0,
+    "repeat_aborts": 15,
+    "transport_retries": 0,
+    "token_count_complete_items": 113
+  },
+  "vote": {
+    "items": 128,
+    "correct": 13,
+    "accuracy": 0.1015625,
+    "tokens": 560788,
+    "tokens_per_correct": 43137.53846153846,
+    "weighted_output": 513541,
+    "wall_seconds": 2886.1966993450187,
+    "decode_seconds": 2851.069719996,
+    "tool_calls": 341,
+    "empty_answers": 46,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "repeat_aborts": 46,
+    "transport_retries": 0,
+    "token_count_complete_items": 82
+  }
+}

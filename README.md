@@ -1,0 +1,49 @@
+# Choosing how an LLM solves math problems under a token budget
+
+EE 608 Applied Modeling and Optimization, course project.
+
+Karthik Mudenahalli Ashoka, Titir Talukder, Ram Kasuru
+
+## What this is
+
+We have three ways to make an LLM solve a math problem (single, vote, targeted), and each one uses a different number of tokens. Problems are not equally hard, so we asked: if we only have an average budget of B tokens per problem, which method should each difficulty level get?
+
+We ran all three methods on 128 problems from Omni-MATH (difficulty 4 and below), then wrote the choice as a linear program and solved it two ways: with CVXPY and with a dual subgradient method we coded ourselves.
+
+## Folders
+
+- `experiment/` the code that runs the models. `ari.py` is the original code, `ari_long.py` is the same file with higher token limits (the originals cut the answers off). `easy.jsonl` is the problem set we used.
+- `results/` the raw output of the run (384 runs = 128 problems x 3 methods), the run log and a summary.
+- `optimization/` the linear program, both solvers, the plots and the 70/30 test.
+
+## How the experiment was run
+
+Models were served with Ollama on one RTX PRO 4500 GPU: qwen3.5:27b (large, token weight 7) and qwen3.5:4b (small, token weight 1). Token budget 25200.
+
+```
+python3 experiment/ari_long.py --dataset experiment/easy.jsonl --split test --limit 128 --budget 25200 --arms single vote targeted --output runs/run-128
+```
+
+## Running the optimization part
+
+```
+pip install -r requirements.txt
+cd optimization
+python3 optimize.py
+```
+
+It reads `results/results.jsonl` and writes the three figures.
+
+## Results
+
+| | Single | Vote | Targeted |
+|---|---|---|---|
+| Accuracy (128 problems) | 20.3% | 10.2% | 25.8% |
+
+At an average budget of 2,500 weighted tokens per problem the optimal allocation reaches 21.5% accuracy. Always running single gets 20.3% at about 10,700 tokens.
+
+## Limitations
+
+- Only 128 problems, so small differences may be noise.
+- Some runs got stuck repeating themselves and were stopped. These count as wrong, and their token use was not logged, so the costs leave them out. If each stuck run is charged the full 25,200, the optimum at 2,500 drops to 19.7%.
+- Difficulty comes from the dataset label, a real system would have to predict it.
