@@ -51,8 +51,8 @@ At an average budget of 2,500 weighted tokens per problem the optimal allocation
 ## ARI provenance and references
 
 This is a three-person EE 608 course project. The experiment runner builds on
-Ram Kasuru's earlier [ARI experiment design](https://github.com/Ramkasuru/ari-omnimath/commit/74ddef9a162f51e3d1f7fc53e617e5fc5d405941),
-recorded on November 26, 2026. The packaged ARI runner and
+Ram Kasuru's ARI experiment design, documented in an ARI project commit on
+November 26, 2026 (`74ddef9`). The packaged ARI runner and
 `experiment/ari.py` have identical Python syntax trees. The course repository
 also includes a higher-token-cap runner and a separate difficulty-based
 allocation analysis. The group author list above credits the course project.
